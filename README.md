@@ -1,7 +1,7 @@
 # Chess---Neural-engine
 A desktop chess application featuring a custom chess engine, trainable neural networks, and an integrated AI training and benchmarking environment.
 
-[Download Chess Arena for Windows](https://github.com/joeel173/Chess---Neural-engine/releases/download/v1.0/Chess-Arena.zip)
+[Download Chess Arena for Windows](https://github.com/joeel173/Chess---Neural-engine/archive/refs/tags/v1.0.zip)
 
 # Chess · Neural Engine
 
@@ -9,7 +9,7 @@ Aplicación local de ajedrez para Windows. La versión **Arena 1.0** incorpora u
 
 ## Primer uso
 
-Abre **Abrir Chess.cmd** o **release/Chess/Chess.exe**. Conserva los archivos vecinos. El juego, el entrenamiento y los experimentos de Arena funcionan sin conexión.
+Extrae todo el ZIP y abre **Abrir Chess.cmd**. La primera vez, el lanzador reconstruye **release/Chess/Chess.exe** a partir de tres partes. Conserva los archivos vecinos. El juego, el entrenamiento y los experimentos de Arena funcionan sin conexión.
 
 | Objetivo | Ruta en la aplicación |
 | --- | --- |
@@ -51,5 +51,3 @@ Antes de restaurar, cierra Chess y conserva una copia del perfil y de los cambio
 - [Hoja de ruta](ROADMAP.md), [cambios](CHANGELOG.md) y [relevo del agente](AGENT_HANDOFF.md) delimitan lo pendiente.
 
 TRAINING-UPDATE.md y TECNICA.md son referencias históricas. La documentación original completa sigue en la copia previa. La versión del paquete de escritorio sigue en 1.0.0 para conservar su identidad. El motor y los resultados identifican su protocolo por separado.
-
-La descarga del código fuente no incluye Chess.exe. Para usar el lanzador, descarga y extrae el ZIP completo de la sección Releases.
