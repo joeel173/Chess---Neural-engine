@@ -1,3 +1,8 @@
+# Chess---Neural-engine
+A desktop chess application featuring a custom chess engine, trainable neural networks, and an integrated AI training and benchmarking environment.
+
+[Download Chess Arena for Windows](https://github.com/joeel173/Chess---Neural-engine/releases/download/v1.0/Chess-Arena.zip)
+
 # Chess · Neural Engine
 
 Aplicación local de ajedrez para Windows. La versión **Arena 1.0** incorpora un buscador propio, dos redes entrenables y un laboratorio de evaluación. En la raíz de este proyecto están el código, los pesos de investigación y los experimentos. La aplicación y la terminología de sus controles están en inglés.
