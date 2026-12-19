@@ -1,0 +1,11 @@
+# Arquitectura y aprendizaje
+
+El método descrito a continuación corresponde a la versión anterior. Consulta TRAINING-UPDATE.md para el método actual con candidato separado, objetivos temporales, rivales de referencia y validación del campeón. Los ocho pesos activos ya no se sustituyen tras cada partida.
+
+Electron carga la interfaz compilada por Vite con aislamiento de contexto, sandbox y Node desactivado en el renderizador. React conserva la partida y el trabajador de entrenamiento al cambiar de pestaña. La demo monta una sesión separada y pausa el entrenamiento personal. El hilo de búsqueda trabaja con una copia de los pesos de la decisión.
+
+chess.js aplica las reglas. features.ts calcula diferencias de material, centro, movilidad geométrica, desarrollo, seguridad del rey y amenazas. La movilidad ignora clavadas. model.ts normaliza las entradas y calcula ocho activaciones h = tanh(Ax). A es fija. El valor V = w·h emplea ocho pesos entrenables. Las contribuciones descomponen cada salida mediante tanh(z)/z con límite 1 en cero. Las barras ordenan las candidatas según su peor réplica legal entre las siete preseleccionadas. Mate y tablas tienen prioridad.
+
+training.ts alterna ocho posiciones, incluida la inicial, aperturas y finales. Ambos bandos usan la misma red durante cada episodio. La selección usa evaluación inmediata, ruido sembrado y exploración entre las primeras cinco opciones. Cada partida terminada entrena los pesos de salida mediante descenso de gradiente sobre la mitad del error cuadrático medio entre tanh(V/4) y el resultado para blancas (+1, 0, −1). H1 se limita a [6, 11] y los demás a [−2, 3]. El gráfico presenta el error previo a actualizar, sin suavizado. La métrica no equivale a Elo. El repertorio pequeño y la búsqueda superficial limitan la fuerza de juego.
+
+train.worker.ts avanza por medias jugadas y emite muestras con identificador de episodio y movimiento, FEN anterior y posterior, SAN y pesos congelados. La interfaz mantiene una sola muestra pendiente y dibuja en requestAnimationFrame. En MAX el trabajador limita la frecuencia de muestras sin limitar los cálculos del episodio. La reproducción inversa solo afecta a la capa de salida. Las estadísticas y los pesos se guardan tras los episodios. El JSON acepta el formato anterior y valida estructura, límites y resultados.

@@ -1,0 +1,14 @@
+[
+  {
+    "N": 100,
+    "meanAbs": 0.31,
+    "extreme": 0,
+    "reversed": 0
+  },
+  {
+    "N": 100,
+    "meanAbs": 52.69,
+    "extreme": 0,
+    "reversed": 38
+  }
+]

@@ -1,0 +1,106 @@
+{
+  "examples": 1451,
+  "positions": 500,
+  "reference": {
+    "total": 11364,
+    "median": 1816.3416000000002
+  },
+  "legal": {
+    "total": 11364,
+    "median": 9.47689999999966
+  },
+  "models": [
+    {
+      "kind": "features",
+      "before": 0.09418273927267638,
+      "after": 0.08401677635092639,
+      "retained": 111,
+      "ms": 240.03309999999874,
+      "inference": {
+        "total": 167869,
+        "median": 13.570200000000114
+      }
+    },
+    {
+      "kind": "sparse",
+      "before": 0.09414133664728273,
+      "after": 0.09233227238377045,
+      "retained": 37,
+      "ms": 1229.9117999999999,
+      "inference": {
+        "total": 197936,
+        "median": 57.889100000000326
+      }
+    }
+  ],
+  "ordering": [
+    {
+      "options": {
+        "tt": false,
+        "order": false
+      },
+      "score": 724,
+      "stats": {
+        "depth": 4,
+        "seldepth": 4,
+        "nodes": 10299,
+        "hits": 0,
+        "cuts": 1691,
+        "qnodes": 8119,
+        "elapsed": 164.77880000000005,
+        "nps": 62502,
+        "fallback": false,
+        "pv": [
+          "h1h7",
+          "c6c5",
+          "e4e5",
+          "c5d5"
+        ]
+      }
+    },
+    {
+      "options": {
+        "tt": false
+      },
+      "score": 724,
+      "stats": {
+        "depth": 4,
+        "seldepth": 4,
+        "nodes": 4701,
+        "hits": 0,
+        "cuts": 943,
+        "qnodes": 3501,
+        "elapsed": 67.81590000000142,
+        "nps": 69320,
+        "fallback": false,
+        "pv": [
+          "h1h7",
+          "c6c5",
+          "e4e5",
+          "c5d5"
+        ]
+      }
+    },
+    {
+      "options": {},
+      "score": 724,
+      "stats": {
+        "depth": 4,
+        "seldepth": 4,
+        "nodes": 4224,
+        "hits": 0,
+        "cuts": 952,
+        "qnodes": 3058,
+        "elapsed": 65.18630000000121,
+        "nps": 64799,
+        "fallback": false,
+        "pv": [
+          "h1h7",
+          "c6c5",
+          "e4e5",
+          "c5d5"
+        ]
+      }
+    }
+  ]
+}
